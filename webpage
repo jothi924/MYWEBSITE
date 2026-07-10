@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My Daily Routine</title>
+</head>
+
+<body bgcolor="lightyellow">
+
+    <center>
+        <h1>My Daily Routine</h1>
+        <p><b>A Day in My Life</b></p>
+    </center>
+
+    <hr>
+
+    <!-- Image -->
+    <center>
+        <img src="C:\Users\user\Desktop\education.avif" alt="Student Image" width="500" height="300">
+    </center>
+
+    <p align="center">
+        <b>Note:</b> Save your image in the same folder as this HTML file and name it
+        <b>student.jpg</b>. You can also replace <b>student.jpg</b> with your own image name.
+    </p>
+
+    <hr>
+
+    <center>
+        <h2>Morning</h2>
+    </center>
+
+    <p align="center">
+        I wake up at 6:00 AM every morning. After brushing my teeth and taking a bath,
+        I have breakfast with my family. Then I get ready and leave for college.
+    </p>
+
+    <hr>
+
+    <center>
+        <h2>College</h2>
+    </center>
+
+    <p align="center">
+        I attend classes, listen to my teachers, and learn new subjects.
+        I complete practical work and enjoy spending time with my friends during breaks.
+    </p>
+
+    <hr>
+
+    <center>
+        <h2>Evening</h2>
+    </center>
+
+    <p align="center">
+        After coming home, I take some rest and have snacks. Then I complete my homework,
+        revise my lessons, and practice programming.
+    </p>
+
+    <hr>
+
+    <center>
+        <h2>Night</h2>
+    </center>
+
+    <p align="center">
+        I have dinner with my family. Before sleeping, I prepare my books for the next day.
+        I go to bed at 10:00 PM and get enough sleep.
+    </p>
+
+    <hr>
+
+    <center>
+        <h2>Conclusion</h2>
+        <p>
+            Following a daily routine helps me stay healthy, disciplined, and successful.
+            I always try to make each day productive and meaningful.
+        </p>
+    </center>
+
+</body>
+</html>
